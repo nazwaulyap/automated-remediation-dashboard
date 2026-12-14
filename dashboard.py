@@ -204,9 +204,9 @@ def dashboard_content():
                         st.warning(status)
 
     else:
-        st.warning(
-            "Masukkan password MikroTik pada sidebar "
-            "untuk menampilkan status interface."
+        st.info(
+            "Dashboard menampilkan riwayat insiden dan "
+            "hasil remediasi yang tersimpan."
         )
 
     st.divider()
